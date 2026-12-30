@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Backcourt",
+    "slug": "backcourt",
+    "scheme": "backcourt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0E14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.backcourt.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Backcourt uses the camera to record games and track live player and ball movement for stats.",
+        "NSMicrophoneUsageDescription": "Backcourt records audio along with game video."
+      }
+    },
+    "android": {
+      "package": "com.backcourt.app",
+      "permissions": ["CAMERA", "RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B0E14"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Backcourt uses the camera to record games and analyze player/ball movement."
+        }
+      ]
+    ],
+    "extra": {
+      "apiBaseUrl": "http://localhost:8000"
+    }
+  }
+}
